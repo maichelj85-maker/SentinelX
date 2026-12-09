@@ -1,0 +1,7 @@
+customtkinter
+requests
+python-dotenv
+dnspython
+pandas
+reportlab
+pillow
